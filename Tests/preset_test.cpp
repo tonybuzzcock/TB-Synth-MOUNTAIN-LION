@@ -50,7 +50,7 @@ int main()
                && a.name (bankSlot (kMinimoog, 0)) == "Carlos",
                "factory presets: Supertramp, Superstition, Quatro, Moroder, Queen, Japan, Foxx, Carlos");
         check (a.name (bankSlot (kWurlitzer, 1)) == "Shine My Machine" && a.get (bankSlot (kWurlitzer, 1), w)
-               && std::fabs (w[kWuDrive] - 0.45f) < 1e-6f && w[kWuVib] == 0.0f, "factory preset: Shine My Machine");
+               && std::fabs (w[kWuDrive] - 0.48f) < 1e-6f && w[kWuVib] == 0.0f, "factory preset: Shine My Machine");
         check (a.get (wurli, w) && instIndex (w[kInst]) == kWurlitzer && std::fabs (w[kWuVol] - 0.85f) < 1e-6f
                && w[kWuVib] == 0.0f && w[kMgCutoff] == kParams[kMgCutoff].def,
                "a factory preset selects its instrument, sets what it lists and leaves the rest at defaults");

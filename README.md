@@ -72,7 +72,7 @@ MASTER, and the tan readout. A LEVEL LED at top right lights amber while it play
 | Oberheim OB-X | 9 | 99 Luftballons | Nena, "99 Luftballons": bright synth stabs that fall back quickly |
 | Oberheim OB-X | 10 | Jarre Brass | Jean-Michel Jarre, who used the OB-X for its brass: a slow-blooming brass section |
 | Wurlitzer 200A | 1 | Supertramp | "Bloody Well Right" intro: dry, no vibrato, amp pushed to grit |
-| Wurlitzer 200A | 2 | Shine My Machine | Suzi Quatro, "Shine My Machine" (1973, Alastair McKenzie's Wurlitzer): no vibrato, AMP DRIVE at 4.5 for a valve-amp snarl |
+| Wurlitzer 200A | 2 | Shine My Machine | Suzi Quatro, "Shine My Machine" (1973, Alastair McKenzie's Wurlitzer): no vibrato, AMP DRIVE at 4.8, the amp just breaking up |
 | Hohner Clavinet D6 | 1 | Superstition | Stevie Wonder: BRILLIANT + TREBLE, both pickups in phase (D-A) |
 | Hohner Clavinet D6 | 2 | Quatro | Suzi Quatro's keyboard player: TREBLE + MEDIUM, bridge pickup, a little mute, preamp pushed |
 | Crumar Multiman | 1 | Full Strings | cellos and violins on both halves, vibrato, a medium sustain |
@@ -182,7 +182,7 @@ the documented behaviour and specifications, to be tuned by ear (as with the oth
   16'; all voices play across the whole keyboard.
 - **Wurlitzer 200A**: reed decays (4.5 s at A1 halving every 16 semitones), second mode at 6.27 x,
   pickup corner 300 Hz, VIBRATO rate 5.6 Hz and depth, damper times, speaker voicing. AMP DRIVE (not on
-  the real 200A): 130 Hz high-pass, +7 dB at 850 Hz, gain 1.5 - 41.5 x into asymmetric valve clipping, a
+  the real 200A): 0 - 5 tapers from clean to a light crunch, 5 - 10 on into full overdrive; 130 Hz high-pass, +7 dB at 850 Hz, gain 1.5 - 41.5 x into asymmetric valve clipping, a
   12" cab rolling off above about 4.5 kHz, output level-matched to the clean 200A (estimates).
 - **Hammond**: drawbar steps 3 dB; percussion decay 0.5 s fast / 2.4 s slow (to -60 dB), soft -6 dB,
   normal takes 3 dB off the drawbars; vibrato depths V1 / V2 / V3 0.22 / 0.42 / 0.70 ms at 6.87 Hz;

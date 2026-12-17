@@ -397,7 +397,7 @@ int main (int argc, char** argv)
         s.setParam (kWuVib, 0.0f);
         // AMP DRIVE: squares the reed up (lower crest factor), peaks about where they were
         double crest[2], rms[2], pks[2];
-        const float drv[2] = { 0.0f, 0.45f };
+        const float drv[2] = { 0.0f, 1.0f };
         for (int k = 0; k < 2; ++k)
         {
             s.setParam (kWuDrive, drv[k]);

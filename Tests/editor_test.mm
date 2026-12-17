@@ -336,7 +336,7 @@ int main (int argc, char** argv)
         PICK (bankSlot (kWurlitzer, 0));
         check (std::fabs (e->getParameter (e, kWuVol) - 0.85f) < 1e-5f, "Wurlitzer 'Supertramp'");
         PICK (bankSlot (kWurlitzer, 1));
-        check (std::fabs (e->getParameter (e, kWuDrive) - 0.45f) < 1e-5f && e->getParameter (e, kWuVib) == 0.0f, "Wurlitzer 'Shine My Machine'");
+        check (std::fabs (e->getParameter (e, kWuDrive) - 0.48f) < 1e-5f && e->getParameter (e, kWuVib) == 0.0f, "Wurlitzer 'Shine My Machine'");
         pump (0.1);
         renderPNG (panel, dir + "/panel_shine_my_machine.png");
     }

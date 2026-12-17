@@ -128,9 +128,10 @@ const FactoryPreset kFactoryPresets[] = {
         { -1, 0.0f } } },
 
     // Suzi Quatro, "Shine My Machine" (debut album, 1973; Alastair McKenzie, who
-    // played a Wurlitzer): played hard into a valve amp pushed to a snarl, no vibrato
+    // played a Wurlitzer): played hard into a valve amp just breaking up, no
+    // vibrato (AMP DRIVE set by the user's ear against the record)
     { kWurlitzer, 1, "Shine My Machine", {
-        { kWuVol, 0.8f }, { kWuVib, 0.0f }, { kWuDrive, 0.45f },
+        { kWuVol, 0.8f }, { kWuVib, 0.0f }, { kWuDrive, 0.48f },
         { -1, 0.0f } } },
 
     // Stevie Wonder, "Superstition": bright and punchy, both pickups in phase

@@ -34,6 +34,16 @@ const double kTremHz = 5.6;                      // 200A vibrato rate (estimate)
 const double kTremDepth = 0.75;                  // gain dip at full VIBRATO (estimate)
 const double kAmpLevel = 0.42;                   // AMP DRIVE output, about level with the clean 200A
 
+// AMP DRIVE knob to amp drive: 0 - 5 tapers from clean to a light valve crunch
+// (the first tenth of the amp's range, set from the user's ear against "Shine My
+// Machine"), 5 - 10 climbs on into full overdrive
+double driveOf (double knob)
+{
+    if (knob <= 0.5) return 0.2 * knob;
+    const double t = (knob - 0.5) / 0.5;
+    return 0.1 + 0.9 * t * std::sqrt (t);
+}
+
 double perSample (double tau, double sr) { return tau <= 0.0 ? 0.0 : std::exp (-1.0 / (tau * sr)); }
 
 int pickVoice (Reed* r, int count, int note, unsigned& clock)
@@ -80,7 +90,7 @@ void WurliEngine::prepare (double s)
     ampMid.peak (850.0, 0.8, 7.0, sr);
     ampCab1.lowpass (4200.0, 0.75, sr);
     ampCab2.lowpass (5200.0, 0.6, sr);
-    drvS.setTime (0.02, sr); drvS.v = pv[kWuDrive];
+    drvS.setTime (0.02, sr); drvS.v = driveOf (pv[kWuDrive]);
     silence();
 }
 
@@ -175,7 +185,7 @@ void WurliEngine::render (float* out, int n)
         y = spkLp.tick (spkPk.tick (spkHp.tick (y)));
         y = dcBlock.hp (y);
         // AMP DRIVE: the outside valve amp (bypassed at 0)
-        const double drv = drvS.tick (pv[kWuDrive]);
+        const double drv = drvS.tick (driveOf (pv[kWuDrive]));
         if (drv > 1e-4)
         {
             const double g = 1.5 + 40.0 * drv * drv;
